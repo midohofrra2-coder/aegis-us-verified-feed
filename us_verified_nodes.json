@@ -1,0 +1,471 @@
+{
+  "generated_at": 1795792736,
+  "country_lock": "US",
+  "verification": "Egypt-ISP-Prefiltered + Cloudflare + ip-api + ipwho.is + ipinfo.io + Google204 + 400KB SpeedGate",
+  "count": 16,
+  "nodes": [
+    {
+      "id": "us-verified-01",
+      "name": "Atlanta, GA — 10.1 Mbps (SHADOWSOCKS)",
+      "city": "Atlanta",
+      "stateCode": "GA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 10.1 Mbps",
+      "host": "149.40.57.133",
+      "port": 19999,
+      "cleanIspExit": false,
+      "ispLabel": "Datacamp Limited (149.40.57.133)",
+      "latencyMs": 114,
+      "speedKbps": 1292,
+      "exitIp": "149.40.57.133",
+      "shareUri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#@ConfigV2RayNG 🇺🇸",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-01",
+        "server": "149.40.57.133",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      }
+    },
+    {
+      "id": "us-verified-02",
+      "name": "Atlanta, GA — 9.7 Mbps (SHADOWSOCKS)",
+      "city": "Atlanta",
+      "stateCode": "GA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 9.7 Mbps",
+      "host": "149.40.57.138",
+      "port": 19999,
+      "cleanIspExit": false,
+      "ispLabel": "Datacamp Limited (149.40.57.138)",
+      "latencyMs": 112,
+      "speedKbps": 1240,
+      "exitIp": "149.40.57.138",
+      "shareUri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.138:19999#@Nexus_Panell چنل تلگرام",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-02",
+        "server": "149.40.57.138",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      }
+    },
+    {
+      "id": "us-verified-03",
+      "name": "Washington, DC — 9.5 Mbps (SHADOWSOCKS)",
+      "city": "Washington",
+      "stateCode": "DC",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 9.5 Mbps",
+      "host": "185.230.230.18",
+      "port": 19999,
+      "cleanIspExit": false,
+      "ispLabel": "Washington DC (185.230.230.142)",
+      "latencyMs": 125,
+      "speedKbps": 1215,
+      "exitIp": "185.230.230.142",
+      "shareUri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.230.230.18:19999#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-03",
+        "server": "185.230.230.18",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      }
+    },
+    {
+      "id": "us-verified-04",
+      "name": "Washington, DC — 9.4 Mbps (SHADOWSOCKS)",
+      "city": "Washington",
+      "stateCode": "DC",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 9.4 Mbps",
+      "host": "172.111.38.72",
+      "port": 19999,
+      "cleanIspExit": false,
+      "ispLabel": "GTHost (172.111.38.72)",
+      "latencyMs": 132,
+      "speedKbps": 1198,
+      "exitIp": "172.111.38.72",
+      "shareUri": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.111.38.72:19999#@ConfigV2RayNG 🇺🇸",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-04",
+        "server": "172.111.38.72",
+        "server_port": 19999,
+        "method": "aes-256-gcm",
+        "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      }
+    },
+    {
+      "id": "us-verified-05",
+      "name": "New York, NY — 9.2 Mbps (SHADOWSOCKS)",
+      "city": "New York",
+      "stateCode": "NY",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 9.2 Mbps",
+      "host": "37.19.198.236",
+      "port": 443,
+      "cleanIspExit": false,
+      "ispLabel": "Datacamp Limited (37.19.198.236)",
+      "latencyMs": 136,
+      "speedKbps": 1179,
+      "exitIp": "37.19.198.236",
+      "shareUri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@37.19.198.236:443#🇺🇸@IRAN_V2PING",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-05",
+        "server": "37.19.198.236",
+        "server_port": 443,
+        "method": "aes-128-gcm",
+        "password": "shadowsocks"
+      }
+    },
+    {
+      "id": "us-verified-06",
+      "name": "New York, NY — 9.1 Mbps (SHADOWSOCKS)",
+      "city": "New York",
+      "stateCode": "NY",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 9.1 Mbps",
+      "host": "37.19.198.160",
+      "port": 443,
+      "cleanIspExit": false,
+      "ispLabel": "Datacamp Limited (37.19.198.160)",
+      "latencyMs": 152,
+      "speedKbps": 1163,
+      "exitIp": "37.19.198.160",
+      "shareUri": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@37.19.198.160:443#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-06",
+        "server": "37.19.198.160",
+        "server_port": 443,
+        "method": "aes-128-gcm",
+        "password": "shadowsocks"
+      }
+    },
+    {
+      "id": "us-verified-07",
+      "name": "Atlanta, GA — 8.9 Mbps (VMESS)",
+      "city": "Atlanta",
+      "stateCode": "GA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "VMESS-TCP • 8.9 Mbps",
+      "host": "172.111.36.253",
+      "port": 1270,
+      "cleanIspExit": false,
+      "ispLabel": "GTHost (172.111.36.253)",
+      "latencyMs": 210,
+      "speedKbps": 1140,
+      "exitIp": "172.111.36.253",
+      "shareUri": "vmess://eyJhZGQiOiIxNzIuMTExLjM2LjI1MyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkBpMTBWUE7CueKBsCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==",
+      "outboundJson": {
+        "type": "vmess",
+        "tag": "us-out-07",
+        "server": "172.111.36.253",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      }
+    },
+    {
+      "id": "us-verified-08",
+      "name": "Ashburn, VA — 8.6 Mbps (VMESS)",
+      "city": "Ashburn",
+      "stateCode": "VA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "VMESS-TCP • 8.6 Mbps",
+      "host": "67.220.95.49",
+      "port": 1270,
+      "cleanIspExit": false,
+      "ispLabel": "GTHost (67.220.95.49)",
+      "latencyMs": 182,
+      "speedKbps": 1097,
+      "exitIp": "67.220.95.49",
+      "shareUri": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyMzE0RjciLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAyMzE0RjciLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "vmess",
+        "tag": "us-out-08",
+        "server": "67.220.95.49",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      }
+    },
+    {
+      "id": "us-verified-09",
+      "name": "Ashburn, VA — 8.3 Mbps (SHADOWSOCKS)",
+      "city": "Ashburn",
+      "stateCode": "VA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 8.3 Mbps",
+      "host": "108.181.133.138",
+      "port": 443,
+      "cleanIspExit": false,
+      "ispLabel": "Psychz Networks (108.181.133.97)",
+      "latencyMs": 207,
+      "speedKbps": 1057,
+      "exitIp": "108.181.133.97",
+      "shareUri": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpIMTJwQUFKWUw@108.181.133.138:443#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-09",
+        "server": "108.181.133.138",
+        "server_port": 443,
+        "method": "chacha20-ietf-poly1305",
+        "password": "H12pAAJYL"
+      }
+    },
+    {
+      "id": "us-verified-10",
+      "name": "Atlanta, GA — 8.2 Mbps (VMESS)",
+      "city": "Atlanta",
+      "stateCode": "GA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "VMESS-TCP • 8.2 Mbps",
+      "host": "172.111.36.126",
+      "port": 1270,
+      "cleanIspExit": false,
+      "ispLabel": "GTHost (172.111.36.126)",
+      "latencyMs": 204,
+      "speedKbps": 1053,
+      "exitIp": "172.111.36.126",
+      "shareUri": "vmess://eyJhZGQiOiIxNzIuMTExLjM2LjEyNiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJcdWQ4M2NcdWRkZmFcdWQ4M2NcdWRkZjggSm9pbitUZWxlZ3JhbTpARmFyYWhfVlBOIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==",
+      "outboundJson": {
+        "type": "vmess",
+        "tag": "us-out-10",
+        "server": "172.111.36.126",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      }
+    },
+    {
+      "id": "us-verified-11",
+      "name": "Washington, DC — 8.0 Mbps (VMESS)",
+      "city": "Washington",
+      "stateCode": "DC",
+      "usTimezone": "America/New_York",
+      "tierBadge": "VMESS-TCP • 8.0 Mbps",
+      "host": "172.111.38.246",
+      "port": 1270,
+      "cleanIspExit": false,
+      "ispLabel": "GTHost (172.111.38.246)",
+      "latencyMs": 218,
+      "speedKbps": 1021,
+      "exitIp": "172.111.38.246",
+      "shareUri": "vmess://eyJhZGQiOiIxNzIuMTExLjM4LjI0NiIsImFpZCI6IjAiLCJhbHBuIjpudWxsLCJmcCI6bnVsbCwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwibmFtZSI6IlVTIPCfh7rwn4e4IHwgQFJheWRpa2FseCB8IEQ1NzIyNCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6MTI3MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBENTcyMjQiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjpudWxsLCJ2IjpudWxsfQ==#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "vmess",
+        "tag": "us-out-11",
+        "server": "172.111.38.246",
+        "server_port": 1270,
+        "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+        "security": "auto",
+        "alter_id": 0,
+        "tls": {
+          "enabled": true,
+          "server_name": "xmfhlpy.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          }
+        }
+      }
+    },
+    {
+      "id": "us-verified-12",
+      "name": "New York, NY — 6.4 Mbps (Reality)",
+      "city": "New York",
+      "stateCode": "NY",
+      "usTimezone": "America/New_York",
+      "tierBadge": "Clean US ISP • Reality-TCP • 6.4 Mbps",
+      "host": "169.40.42.163",
+      "port": 443,
+      "cleanIspExit": true,
+      "ispLabel": "Clouvider Limited (162.120.69.88)",
+      "latencyMs": 259,
+      "speedKbps": 818,
+      "exitIp": "162.120.69.88",
+      "shareUri": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?flow=xtls-rprx-vision&fp=chrome&host=yahoo.com&path=/&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "vless",
+        "tag": "us-out-12",
+        "server": "169.40.42.163",
+        "server_port": 443,
+        "tls": {
+          "enabled": true,
+          "server_name": "yahoo.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+            "short_id": "c39cc7310a"
+          }
+        },
+        "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp"
+      }
+    },
+    {
+      "id": "us-verified-13",
+      "name": "Reston, VA — 6.4 Mbps (SHADOWSOCKS)",
+      "city": "Reston",
+      "stateCode": "VA",
+      "usTimezone": "America/New_York",
+      "tierBadge": "SHADOWSOCKS-TCP • 6.4 Mbps",
+      "host": "15.204.246.132",
+      "port": 7307,
+      "cleanIspExit": false,
+      "ispLabel": "OVH SAS (15.204.246.132)",
+      "latencyMs": 209,
+      "speedKbps": 816,
+      "exitIp": "15.204.246.132",
+      "shareUri": "ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸",
+      "outboundJson": {
+        "type": "shadowsocks",
+        "tag": "us-out-13",
+        "server": "15.204.246.132",
+        "server_port": 7307,
+        "method": "aes-256-gcm",
+        "password": "FoOiGlkAA9yPEGP"
+      }
+    },
+    {
+      "id": "us-verified-14",
+      "name": "New York, NY — 6.3 Mbps (Reality)",
+      "city": "New York",
+      "stateCode": "NY",
+      "usTimezone": "America/New_York",
+      "tierBadge": "Reality-TCP • 6.3 Mbps",
+      "host": "169.40.42.90",
+      "port": 443,
+      "cleanIspExit": false,
+      "ispLabel": "Clouvider Limited (185.195.57.168)",
+      "latencyMs": 376,
+      "speedKbps": 808,
+      "exitIp": "185.195.57.168",
+      "shareUri": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.90:443?flow=xtls-rprx-vision&fp=chrome&host=yahoo.com&path=/&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#🇺🇸 | تلگرام: @IRJetConfig #RK",
+      "outboundJson": {
+        "type": "vless",
+        "tag": "us-out-14",
+        "server": "169.40.42.90",
+        "server_port": 443,
+        "tls": {
+          "enabled": true,
+          "server_name": "yahoo.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+            "short_id": "c39cc7310a"
+          }
+        },
+        "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp"
+      }
+    },
+    {
+      "id": "us-verified-15",
+      "name": "New York, NY — 6.2 Mbps (Reality)",
+      "city": "New York",
+      "stateCode": "NY",
+      "usTimezone": "America/New_York",
+      "tierBadge": "Reality-TCP • 6.2 Mbps",
+      "host": "45.144.112.55",
+      "port": 443,
+      "cleanIspExit": false,
+      "ispLabel": "Clouvider Limited (45.144.112.55)",
+      "latencyMs": 702,
+      "speedKbps": 789,
+      "exitIp": "45.144.112.55",
+      "shareUri": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#@Nexus_Panell چنل تلگرام",
+      "outboundJson": {
+        "type": "vless",
+        "tag": "us-out-15",
+        "server": "45.144.112.55",
+        "server_port": 443,
+        "tls": {
+          "enabled": true,
+          "server_name": "yahoo.com",
+          "utls": {
+            "enabled": true,
+            "fingerprint": "chrome"
+          },
+          "reality": {
+            "enabled": true,
+            "public_key": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
+            "short_id": "c39cc7310a"
+          }
+        },
+        "uuid": "d65cc14c-f53f-4fe2-b262-97856601319c",
+        "flow": "xtls-rprx-vision",
+        "packet_encoding": "xudp"
+      }
+    },
+    {
+      "id": "us-verified-16",
+      "name": "New York, NY — 5.9 Mbps (VMESS)",
+      "city": "New York",
+      "stateCode": "NY",
+      "usTimezone": "America/New_York",
+      "tierBadge": "VMESS-TCP • 5.9 Mbps",
+      "host": "67.220.85.46",
+      "port": 18000,
+      "cleanIspExit": false,
+      "ispLabel": "GTHost (67.220.85.46)",
+      "latencyMs": 212,
+      "speedKbps": 761,
+      "exitIp": "67.220.85.46",
+      "shareUri": "vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+HuvCfh7gyMzEzMTQgfCDimqHvuI9UZWxlZ3JhbSA9IHQubWUvU09Ta2V5TkVUIiwgImFkZCI6ICI2Ny4yMjAuODUuNDYiLCAicG9ydCI6ICIxODAwMCIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICIvP1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwgInBhdGgiOiAiIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaW5zZWN1cmUiOiAiIiwgInBjcyI6ICIiLCAidmNuIjogIiIsICJlY2giOiAiIiwgInBxdiI6ICIifQ==#@VPsave",
+      "outboundJson": {
+        "type": "vmess",
+        "tag": "us-out-16",
+        "server": "67.220.85.46",
+        "server_port": 18000,
+        "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+        "security": "auto",
+        "alter_id": 0
+      }
+    }
+  ]
+}
